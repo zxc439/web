@@ -1,0 +1,20 @@
+const DOWNLOAD_FILES = [
+  {cat:'audio', icon:'🎧', title:'标准录音 1', file:'标准录音 1.mp3'},
+  {cat:'audio', icon:'🎧', title:'标准录音 2', file:'标准录音 2.mp3'},
+  {cat:'doc', icon:'📄', title:'倒数的认识 · 练习题', file:'倒数的认识_练习题.docx'},
+  {cat:'doc', icon:'📝', title:'倒数的认识 · 任务单', file:'倒数的认识_任务单.docx'},
+  {cat:'doc', icon:'📄', title:'分数乘法整理和复习 · 练习题', file:'分数乘法的整理和复习_练习题.docx'},
+  {cat:'doc', icon:'📝', title:'分数乘法整理和复习 · 任务单', file:'分数乘法的整理和复习_任务单.docx'},
+  {cat:'doc', icon:'📄', title:'分数除法（第 2 课时）· 练习题', file:'分数除法（第2课时）_练习题.docx'},
+  {cat:'doc', icon:'📝', title:'分数除法（第 2 课时）· 任务单', file:'分数除法（第2课时）_任务单.docx'},
+  {cat:'doc', icon:'📄', title:'解决实际问题（第 1 课时）· 练习题', file:'解决实际问题（第1课时）_练习题.docx'},
+  {cat:'doc', icon:'📝', title:'解决实际问题（第 1 课时）· 任务单', file:'解决实际问题（第1课时）_任务单.docx'},
+  {cat:'doc', icon:'📄', title:'解决实际问题（第 2 课时）· 练习题', file:'解决实际问题（第2课时）_练习题.docx'},
+  {cat:'doc', icon:'📝', title:'解决实际问题（第 2 课时）· 任务单', file:'解决实际问题（第2课时）_任务单.docx'},
+  {cat:'doc', icon:'📄', title:'解决问题（第 1 课时）· 练习题', file:'解决问题（第1课时）_练习题.docx'},
+  {cat:'doc', icon:'📝', title:'解决问题（第 1 课时）· 任务单', file:'解决问题（第1课时）_任务单.docx'},
+  {cat:'doc', icon:'📄', title:'位置与方向（二）（第 2 课时）· 练习题', file:'位置与方向（二）（第2课时）_练习题.docx'},
+  {cat:'doc', icon:'📝', title:'位置与方向（二）（第 2 课时）· 任务单', file:'位置与方向（二）（第2课时）_任务单.docx'},
+  {cat:'doc', icon:'📄', title:'位置与方向（二）第 3 课时 · 练习题', file:'位置与方向（二）第3课时_练习题.docx'},
+  {cat:'doc', icon:'📝', title:'位置与方向（二）第 3 课时 · 任务单', file:'位置与方向（二）第3课时_任务单.docx'}
+];
